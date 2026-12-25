@@ -1,0 +1,31 @@
+{
+ "sfx": [
+  "pick1",
+  "pick2",
+  "pick3",
+  "pick4",
+  "wash1",
+  "wash2",
+  "bump1",
+  "bump2",
+  "gem1",
+  "gem2",
+  "crumble1",
+  "crumble2",
+  "cage1",
+  "cage2",
+  "lose1",
+  "undo1",
+  "undo2",
+  "restart1",
+  "hint",
+  "win",
+  "star",
+  "coin1",
+  "tap1",
+  "tap2",
+  "open"
+ ],
+ "music": "music",
+ "music_s": 102.01
+}
